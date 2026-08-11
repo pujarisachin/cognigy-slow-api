@@ -1,0 +1,10 @@
+services:
+  cognigy-slow-api:
+    build: .
+    container_name: cognigy-slow-api
+    restart: unless-stopped
+    ports:
+      - "8085:3000"
+    environment:
+      PORT: 3000
+      # API_KEY: secret123   # uncomment to require X-API-Key auth
